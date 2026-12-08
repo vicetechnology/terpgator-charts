@@ -6,6 +6,8 @@ The pipeline, the raw PDFs, and the SQLite database stay in the private course r
 
 Coverage is July 19, 2019 through November 6, 2026.
 
+The page is live at <https://terpgator-milestone2.streamlit.app/>.
+
 ## Run locally
 
 Python 3.11, 3.12, or 3.13.
@@ -19,9 +21,6 @@ streamlit run apps/milestone2_charts.py
 
 ## Streamlit Community Cloud
 
-The course repository is private and this GitHub account is not an admin on it, so Community Cloud cannot deploy that repository. Deploy this one instead.
+Deployed from this repository, branch `main`, main file `apps/milestone2_charts.py`, Python 3.12.
 
-- Repository: `vicetechnology/terpgator-charts`
-- Branch: `main`
-- Main file path: `apps/milestone2_charts.py`
-- Python version: 3.12
+<https://terpgator-milestone2.streamlit.app/>
