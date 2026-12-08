@@ -1,0 +1,14 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1B2A4A"
+backgroundColor = "#F7F4EE"
+secondaryBackgroundColor = "#EFEAE1"
+textColor = "#1F2933"
+linkColor = "#0E7C86"
+borderColor = "#E4DFD4"
+font = "sans-serif"
+paddingTop = "1.25rem"
+paddingBottom = "2rem"

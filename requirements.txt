@@ -1,0 +1,2 @@
+# Chart viewer only. The full pipeline stays in the private course repository.
+-e .
