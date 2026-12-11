@@ -55,8 +55,10 @@ operator_ids = menu["operator_id"].tolist()
 default_company = operator_ids.index("trulieve") if "trulieve" in operator_ids else 0
 
 st.title("Milestone 2 charts")
+first_report = pd.to_datetime(statewide["report_date"]).min()
+last_report = pd.to_datetime(statewide["report_date"]).max()
 st.caption(
-    "July 19, 2019 through November 6, 2026. "
+    f"{_date_label(first_report)} through {_date_label(last_report)}. "
     "This page reads the saved figures and the committed weekly tables. "
     "It does not fit a model and it does not download anything."
 )
